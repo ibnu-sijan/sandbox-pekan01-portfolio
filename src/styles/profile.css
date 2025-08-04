@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer components {
+
+    .avatar {
+        @apply
+        /*
+        bg-[url(@images/ai-generated-8548348_900.png)]
+        bg-top
+        bg-cover
+        */
+        w-36 md:w-44 lg:w-96
+        h-36 md:h-44 lg:h-96
+        rounded-lg
+        border-2
+        border-gray-500
+        dark:border-gray-200;
+    }
+    
+    .intro {
+        @apply
+        text-2xl
+        lg:text-4xl
+        font-bold
+        text-gray-800
+        dark:text-white;
+    }
+
+    .about-me {
+        @apply
+        text-xl
+        leading-loose
+        mt-4
+        text-center
+        lg:text-start
+        text-gray-800
+        dark:text-white;
+    }
+        
+
+}
